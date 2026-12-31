@@ -6,12 +6,13 @@ body {
 fieldset {
     background-color: black;
     color: rgb(0, 255, 76);
-    width: 85%;
+    width: 80%;
     max-width: 1000px;
     height: 300px;
     padding: 20px;
     border-radius: 20px;
     box-shadow: 15px 15px 15px 3px rgb(0, 0, 0);
+    margin: 35% auto;
 }
 
 #sub {
