@@ -2,3 +2,20 @@ body {
     background-color: rgb(204, 218, 99);
 
 }
+
+form {
+    text-align: center;
+    width: 90%;
+    margin: auto;
+    background-color: rgb(38, 8, 228);
+}
+
+div {
+    margin: 10px auto;
+}
+
+fieldset {
+    border: 10px red solid;
+    margin: 250px auto;
+
+}
